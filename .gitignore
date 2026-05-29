@@ -26,3 +26,7 @@ yarn-error.log*
 ERZ***
 .idea
 
+/public/dicty/
+/public/gono/
+/public/spn23f/
+/public/wheat/
